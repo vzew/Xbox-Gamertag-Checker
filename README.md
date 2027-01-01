@@ -84,5 +84,5 @@ The program runs continuously until interrupted (Ctrl+C). Every 40 checks, it pa
 
 ### Authors
 - dan — https://github.com/Dansvn
-- hax — https://github.com/6hax
+- hax — https://github.com/vzew
 
