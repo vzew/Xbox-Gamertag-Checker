@@ -74,7 +74,7 @@ def create_file_with_ascii():
   ██║   ██║██╔══██║██║╚██╔╝██║██╔══╝     ██║   ██╔══██║██║   ██║
   ╚██████╔╝██║  ██║██║ ╚═╝ ██║███████╗   ██║   ██║  ██║╚██████╔╝
    ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝
-           https://github.com/6hax | https://github.com/Dansvn
+           https://github.com/vzew | https://github.com/Dansvn
 """
     with open("Gamertags_Available.txt", "w", encoding="utf-8") as file:
         file.write(ascii_art + "\n")
@@ -148,7 +148,7 @@ def print_banner():
 ██╔╝ ██╗██████╔╝╚██████╔╝██╔╝ ██╗    ██║     ██║██║ ╚████║██████╔╝███████╗██║  ██║
 ╚═╝  ╚═╝╚═════╝  ╚═════╝ ╚═╝  ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═══╝╚═════╝ ╚══════╝╚═╝  ╚═╝
                                                                                   
-made by hax & dan | github.com/6hax
+made by hax & dan | github.com/vzew
 """
     animate_banner(banner, delay=0.01)
 
